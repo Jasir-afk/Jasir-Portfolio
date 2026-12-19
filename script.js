@@ -104,7 +104,7 @@ document.addEventListener('mousemove', (e) => {
     waveAmplitude: 0.80,
     particleSize: 1,
     lerpSpeed: 0.10,
-    color: '#e38646',
+    color: '#e11d48',
     particleVariance: 1,
     rotationSpeed: 0,
     depthFactor: 0.6,
@@ -278,7 +278,7 @@ document.addEventListener('mousemove', (e) => {
   let W, H, particles = [], mouse = { x: null, y: null };
   let sectionRect, centerX, centerY, radius;
 
-  const COLORS = ['#d97706', '#b45309', '#71717a', '#a1a1aa'];
+  const COLORS = ['#e11d48', '#be123c', '#71717a', '#a1a1aa'];
   const COUNT = 50;
 
   function resize() {
@@ -358,7 +358,7 @@ document.addEventListener('mousemove', (e) => {
           ctx.beginPath();
           ctx.moveTo(particles[i].x, particles[i].y);
           ctx.lineTo(particles[j].x, particles[j].y);
-          ctx.strokeStyle = '#d97706';
+          ctx.strokeStyle = '#e11d48';
           ctx.globalAlpha = (1 - dist / 80) * 0.12;
           ctx.lineWidth = 0.4;
           ctx.stroke();
@@ -426,14 +426,15 @@ window.addEventListener('scroll', () => {
 // ─── Typing Animation ───
 (function initTyping() {
   const phrases = [
-    'Beautiful Flutter Apps',
-    'Cross-Platform Solutions',
-    'REST API Integrations',
-    'Play Store Apps',
-    'Seamless UI/UX',
+    'Shopify Stores & Catalogs',
+    'Flutter E-Commerce Apps',
+    'High-Converting Meta Ads',
+    'Order & COD Workflows',
+    'Play Store Mobile Apps',
   ];
   let pIdx = 0, cIdx = 0, deleting = false;
   const el = document.getElementById('typingText');
+  if (!el) return;
 
   function type() {
     const word = phrases[pIdx];
@@ -526,3 +527,319 @@ document.querySelectorAll('.about-text-col, .about-photo-col').forEach(el => {
   el.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
   sectionObserver.observe(el);
 });
+
+
+// ─── App Showcases & Shared Lightbox ───
+(function initProjectShowcases() {
+  const lightbox = document.getElementById('screenshotLightbox');
+  const lightboxBackdrop = document.getElementById('lightboxBackdrop');
+  const lightboxClose = document.getElementById('lightboxClose');
+  const lightboxPrev = document.getElementById('lightboxPrev');
+  const lightboxNext = document.getElementById('lightboxNext');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxTitle = document.getElementById('lightboxTitle');
+  const lightboxCounter = document.getElementById('lightboxCounter');
+  const lightboxCaption = document.getElementById('lightboxCaption');
+
+  let activeController = null;
+
+  function syncLightbox(screens, index) {
+    const item = screens[index];
+    if (lightboxImg) {
+      lightboxImg.src = item.src;
+      lightboxImg.alt = item.alt;
+    }
+    if (lightboxTitle) lightboxTitle.textContent = item.title;
+    if (lightboxCounter) lightboxCounter.textContent = item.code;
+    if (lightboxCaption) lightboxCaption.textContent = item.desc;
+  }
+
+  function openLightbox(controller) {
+    if (!lightbox) return;
+    activeController = controller;
+    syncLightbox(controller.screens, controller.getIndex());
+    lightbox.hidden = false;
+    document.body.style.overflow = 'hidden';
+    if (lightboxClose) lightboxClose.focus();
+  }
+
+  function closeLightbox() {
+    if (!lightbox) return;
+    lightbox.hidden = true;
+    document.body.style.overflow = '';
+    activeController = null;
+  }
+
+  if (lightboxBackdrop) lightboxBackdrop.addEventListener('click', closeLightbox);
+  if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+  if (lightboxPrev) lightboxPrev.addEventListener('click', () => activeController && activeController.step(-1));
+  if (lightboxNext) lightboxNext.addEventListener('click', () => activeController && activeController.step(1));
+
+  document.addEventListener('keydown', (e) => {
+    if (!lightbox || lightbox.hidden || !activeController) return;
+    if (e.key === 'Escape') closeLightbox();
+    else if (e.key === 'ArrowLeft') activeController.step(-1);
+    else if (e.key === 'ArrowRight') activeController.step(1);
+  });
+
+  function setupShowcase(config) {
+    const root = document.getElementById(config.rootId);
+    const activeImg = document.getElementById(config.imgId);
+    const screenCode = document.getElementById(config.codeId);
+    const screenText = document.getElementById(config.textId);
+    const prevBtn = document.getElementById(config.prevId);
+    const nextBtn = document.getElementById(config.nextId);
+    const stageTrigger = document.getElementById(config.stageId);
+    const expandBtn = document.getElementById(config.expandId);
+
+    if (!root || !activeImg) return;
+
+    const tabs = root.querySelectorAll('.screen-tab');
+    const thumbs = root.querySelectorAll('.thumb-item');
+    let currentIndex = 0;
+
+    function setActiveScreen(index) {
+      currentIndex = (index + config.screens.length) % config.screens.length;
+      const item = config.screens[currentIndex];
+
+      activeImg.classList.add('is-switching');
+      setTimeout(() => {
+        activeImg.src = item.src;
+        activeImg.alt = item.alt;
+        activeImg.classList.remove('is-switching');
+      }, 120);
+
+      if (screenCode) screenCode.textContent = item.code;
+      if (screenText) screenText.textContent = item.desc;
+
+      tabs.forEach((tab, idx) => {
+        const isSelected = idx === currentIndex;
+        tab.classList.toggle('active', isSelected);
+        tab.setAttribute('aria-selected', String(isSelected));
+      });
+
+      thumbs.forEach((thumb, idx) => {
+        thumb.classList.toggle('active', idx === currentIndex);
+      });
+
+      if (lightbox && !lightbox.hidden && activeController === controller) {
+        syncLightbox(config.screens, currentIndex);
+      }
+    }
+
+    const controller = {
+      screens: config.screens,
+      getIndex: () => currentIndex,
+      step: (delta) => setActiveScreen(currentIndex + delta)
+    };
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => setActiveScreen(parseInt(tab.dataset.index, 10)));
+    });
+    thumbs.forEach(thumb => {
+      thumb.addEventListener('click', () => setActiveScreen(parseInt(thumb.dataset.index, 10)));
+    });
+    if (prevBtn) prevBtn.addEventListener('click', () => setActiveScreen(currentIndex - 1));
+    if (nextBtn) nextBtn.addEventListener('click', () => setActiveScreen(currentIndex + 1));
+
+    if (stageTrigger) {
+      stageTrigger.addEventListener('click', () => openLightbox(controller));
+      stageTrigger.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openLightbox(controller);
+        }
+      });
+    }
+    if (expandBtn) expandBtn.addEventListener('click', () => openLightbox(controller));
+  }
+
+  setupShowcase({
+    rootId: 'caremallShowcase',
+    imgId: 'caremallActiveImg',
+    codeId: 'caremallScreenCode',
+    textId: 'caremallScreenText',
+    prevId: 'caremallPrevBtn',
+    nextId: 'caremallNextBtn',
+    stageId: 'caremallPhoneMockup',
+    expandId: 'caremallExpandBtn',
+    screens: [
+      {
+        src: 'assets/images/caremall/caremall-home.jpg',
+        alt: 'CareMall Home Screen',
+        title: 'CareMall — Home Discovery',
+        code: '01 / 05',
+        desc: 'Home discovery feed with live product search, Earn+ rewards shortcut, hero banners, brand strip, categories, and flash deal cards.'
+      },
+      {
+        src: 'assets/images/caremall/caremall-categories.jpg',
+        alt: 'CareMall Categories Screen',
+        title: 'CareMall — All Categories',
+        code: '02 / 05',
+        desc: 'Dual-mode catalog browser with instant search and Shop by Category / Shop by Brand segmented toggle.'
+      },
+      {
+        src: 'assets/images/caremall/caremall-video.jpg',
+        alt: 'CareMall Shoppable Video Reels Screen',
+        title: 'CareMall — Video Shopping',
+        code: '03 / 05',
+        desc: 'Full-screen vertical shoppable video feed with reel counter, like/share/mute controls, and direct product quick-buy card.'
+      },
+      {
+        src: 'assets/images/caremall/caremall-cart.jpg',
+        alt: 'CareMall My Cart Screen',
+        title: 'CareMall — Cart & Checkout',
+        code: '04 / 05',
+        desc: '3-step checkout stepper (Cart, Summary, Payment), quantity & savings breakdown, return badge, and sticky Place Order bar.'
+      },
+      {
+        src: 'assets/images/caremall/caremall-splash.png',
+        alt: 'CareMall Splash Screen',
+        title: 'CareMall — Brand Splash',
+        code: '05 / 05',
+        desc: 'Clean, fast-loading brand launch screen featuring the CareMall mark and minimal white canvas.'
+      }
+    ]
+  });
+
+  setupShowcase({
+    rootId: 'caremallEarnShowcase',
+    imgId: 'earnActiveImg',
+    codeId: 'earnScreenCode',
+    textId: 'earnScreenText',
+    prevId: 'earnPrevBtn',
+    nextId: 'earnNextBtn',
+    stageId: 'earnPhoneMockup',
+    expandId: 'earnExpandBtn',
+    screens: [
+      {
+        src: 'assets/images/caremall-earn/earn-01-splash.png',
+        alt: 'CareMall Earn+ Splash Screen',
+        title: 'CareMall Earn+ — 01 Splash',
+        code: '01 / 08',
+        desc: 'Branded launch screen introducing Earn+ by CareMall with a crisp, fast-loading white canvas.'
+      },
+      {
+        src: 'assets/images/caremall-earn/earn-02-dashboard.jpg',
+        alt: 'CareMall Earn+ Affiliate Dashboard',
+        title: 'CareMall Earn+ — 02 Affiliate Dashboard',
+        code: '02 / 08',
+        desc: 'Affiliate hub featuring Quick Actions (Generate Link, View Payouts, Earning Panel, My Orders) and monthly sales target tracking.'
+      },
+      {
+        src: 'assets/images/caremall-earn/earn-03-analytics.jpg',
+        alt: 'CareMall Earn+ Performance Analytics',
+        title: 'CareMall Earn+ — 03 Performance Analytics',
+        code: '03 / 08',
+        desc: 'Real-time affiliate metrics for Clicks, Total Orders, Total Revenue, and 30-day Overall Performance trend chart.'
+      },
+      {
+        src: 'assets/images/caremall-earn/earn-04-orders.jpg',
+        alt: 'CareMall Earn+ Order Management',
+        title: 'CareMall Earn+ — 04 Order Management',
+        code: '04 / 08',
+        desc: 'Order status distribution donut chart (Delivered, Processing, Cancelled, Returned) and recent affiliate orders feed.'
+      },
+      {
+        src: 'assets/images/caremall-earn/earn-05-generate-link.jpg',
+        alt: 'CareMall Earn+ Generate Link Catalog',
+        title: 'CareMall Earn+ — 05 Generate Link',
+        code: '05 / 08',
+        desc: 'Searchable product catalog with ratings, pricing, and one-tap Generate Link buttons for affiliate sharing.'
+      },
+      {
+        src: 'assets/images/caremall-earn/earn-06-link-modal.jpg',
+        alt: 'CareMall Earn+ Link Generated Modal',
+        title: 'CareMall Earn+ — 06 Link Generated Modal',
+        code: '06 / 08',
+        desc: 'Instant deep-link confirmation sheet with one-tap Copy, Share, and Open actions for the generated affiliate URL.'
+      },
+      {
+        src: 'assets/images/caremall-earn/earn-07-drawer.jpg',
+        alt: 'CareMall Earn+ Navigation Drawer',
+        title: 'CareMall Earn+ — 07 Navigation Drawer',
+        code: '07 / 08',
+        desc: 'Structured side navigation for Dashboard, Affiliate Orders filters, Earning Panel, Payout Panel, and Link Management.'
+      },
+      {
+        src: 'assets/images/caremall-earn/earn-08-kyc.jpg',
+        alt: 'CareMall Earn+ KYC Verification',
+        title: 'CareMall Earn+ — 08 KYC Verification',
+        code: '08 / 08',
+        desc: 'Verified KYC status banner (APPROVED) paired with personal information and address details for payout compliance.'
+      }
+    ]
+  });
+
+  setupShowcase({
+    rootId: 'caremallRiderShowcase',
+    imgId: 'riderActiveImg',
+    codeId: 'riderScreenCode',
+    textId: 'riderScreenText',
+    prevId: 'riderPrevBtn',
+    nextId: 'riderNextBtn',
+    stageId: 'riderPhoneMockup',
+    expandId: 'riderExpandBtn',
+    screens: [
+      {
+        src: 'assets/images/caremall-rider/rider-01-splash.png',
+        alt: 'CareMall Rider Splash Screen',
+        title: 'CareMall Rider — 01 Splash',
+        code: '01 / 05',
+        desc: 'Branded launch screen introducing Rider by CareMall with a clean, instant-load presentation.'
+      },
+      {
+        src: 'assets/images/caremall-rider/rider-02-orders.jpg',
+        alt: 'CareMall Rider Orders Dashboard',
+        title: 'CareMall Rider — 02 Orders Dashboard',
+        code: '02 / 05',
+        desc: 'Live Online/Offline duty switch, COD & delivery counters, status tabs (New, In Transit, Returns, History), and Start Delivery dispatch cards.'
+      },
+      {
+        src: 'assets/images/caremall-rider/rider-03-route.jpg',
+        alt: 'CareMall Rider Route & Stops Screen',
+        title: 'CareMall Rider — 03 Route & Stops',
+        code: '03 / 05',
+        desc: 'Active route overview showing remaining stops, customer addresses, and direct phone contact for last-mile delivery.'
+      },
+      {
+        src: 'assets/images/caremall-rider/rider-04-wallet.jpg',
+        alt: 'CareMall Rider Wallet Screen',
+        title: 'CareMall Rider — 04 My Wallet',
+        code: '04 / 05',
+        desc: 'Real-time rider balance card with total earned/withdrawn summary, Withdraw CTA, and itemized order earning history.'
+      },
+      {
+        src: 'assets/images/caremall-rider/rider-05-profile.jpg',
+        alt: 'CareMall Rider Profile & KYC Screen',
+        title: 'CareMall Rider — 05 Profile & KYC',
+        code: '05 / 05',
+        desc: 'Rider profile with personal details, KYC Approved verification status, and quick access to Vehicle & Payment settings.'
+      }
+    ]
+  });
+})();
+
+
+// ─── Cinematic Hero Subtle Parallax ───
+(function initCinemaParallax() {
+  const hero = document.getElementById('home');
+  const portrait = document.getElementById('heroPhotoFrame');
+  const typo = document.querySelector('.cinema-typo');
+  if (!hero || !portrait || !typo) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  hero.addEventListener('mousemove', (e) => {
+    if (window.innerWidth <= 900) return;
+    const rect = hero.getBoundingClientRect();
+    const nx = (e.clientX - rect.left) / rect.width - 0.5;
+    const ny = (e.clientY - rect.top) / rect.height - 0.5;
+    portrait.style.transform = `translate3d(${nx * -12}px, ${ny * -10}px, 0)`;
+    typo.style.transform = `translate3d(${nx * 14}px, calc(-54% + ${ny * 10}px), 0)`;
+  });
+
+  hero.addEventListener('mouseleave', () => {
+    portrait.style.transform = '';
+    typo.style.transform = '';
+  });
+})();

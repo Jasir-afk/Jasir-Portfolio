@@ -1,15 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jasir | Flutter Developer Portfolio</title>
-  <meta name="description" content="Jasir – Passionate Flutter Developer skilled in building responsive, cross-platform mobile apps. View projects, skills, and experience." />
+  <title>Jasir | E-commerce Executive &amp; Flutter Developer</title>
+  <meta name="description"
+    content="Jasir – E-commerce Executive &amp; Flutter Developer skilled in Shopify store management, product listing, SKU &amp; COD workflows, Meta Ads, and Play Store mobile apps." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
   <script>document.body.classList.add('splash-active');</script>
 
@@ -21,7 +26,7 @@
         <span class="splash-name">Jasir</span>
         <span class="splash-bracket">/&gt;</span>
       </div>
-      <p class="splash-sub">Flutter Developer</p>
+      <p class="splash-sub">E-commerce Executive · Flutter Dev</p>
       <div class="splash-progress-track">
         <div class="splash-progress-fill" id="splashProgressFill"></div>
       </div>
@@ -50,55 +55,99 @@
       <li><a href="#projects" class="nav-link">Projects</a></li>
       <li><a href="#contact" class="nav-link">Contact</a></li>
     </ul>
-    <a href="#contact" class="btn-hire">Hire Me</a>
+    <a href="#contact" class="btn-hire">Contact</a>
     <button class="hamburger" id="hamburger" aria-label="Toggle menu">
       <span></span><span></span><span></span>
     </button>
   </nav>
 
-  <!-- ─── HERO ─── -->
-  <section class="hero" id="home">
+  <!-- ─── HERO (Cinematic Editorial Poster) ─── -->
+  <section class="hero hero-cinema" id="home">
     <canvas id="particleCanvas"></canvas>
-    <div class="hero-content">
-      <div class="hero-badge animate-fade-up">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
-        Available for work
-      </div>
-      <h1 class="hero-title animate-fade-up delay-1">
-        Hi, I'm <span class="gradient-text">Jasir</span>
-      </h1>
-      <div class="hero-subtitle animate-fade-up delay-2">
-        <span class="typing-prefix">I build </span>
-        <span class="typing-text" id="typingText"></span>
-        <span class="typing-cursor">|</span>
-      </div>
-      <p class="hero-desc animate-fade-up delay-3">
-        A passionate Flutter developer crafting beautiful, high-performance
-        cross-platform mobile experiences. From idea to Play Store — I ship it.
-      </p>
-      <div class="hero-cta animate-fade-up delay-4">
-        <a href="#projects" class="btn-primary">View My Work</a>
-        <a href="assets/Jasir_CV.pdf" class="btn-outline" download>Download CV</a>
-      </div>
-      <div class="hero-social animate-fade-up delay-5">
-        <a href="mailto:muhammedjasire@gmail.com" class="social-pill" aria-label="Email">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-          Email
-        </a>
-        <a href="https://www.linkedin.com/in/jasire" target="_blank" class="social-pill" aria-label="LinkedIn">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
-          LinkedIn
-        </a>
-        <a href="tel:+917034415936" class="social-pill" aria-label="Phone">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.29h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.09a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16a2 2 0 0 1 .27.92z"/></svg>
-          +91 70344 15936
-        </a>
-      </div>
+
+    <!-- Atmospheric Monochrome Background Photo -->
+    <div class="cinema-bg-photo" aria-hidden="true">
+      <img src="assets/images/photo5.png" alt="" />
     </div>
-    <div class="hero-image animate-slide-left delay-2">
-      <div class="photo-frame">
-        <img src="assets/images/photo5.png" alt="Jasir - Flutter Developer" class="developer-photo" />
+
+    <!-- Subtle diagonal architectural lines -->
+    <div class="cinema-lines" aria-hidden="true">
+      <span class="diag-line line-a"></span>
+      <span class="diag-line line-b"></span>
+    </div>
+
+    <!-- Left-edge vertical editorial anchor -->
+    <div class="cinema-vertical-label" aria-hidden="true">
+      <span class="vlabel-line"></span>
+      <span>PORTFOLIO · KERALA, INDIA</span>
+    </div>
+
+    <!-- Right-edge vertical scroll cue -->
+    <a href="#about" class="cinema-scroll-rail" aria-label="Scroll to About">
+      <span>SCROLL</span>
+      <span class="scroll-rail-track"><span class="scroll-rail-dot"></span></span>
+    </a>
+
+    <div class="cinema-stage" id="cinemaStage">
+      <!-- Thin architectural wireframe with crimson corner brackets -->
+      <div class="cinema-wireframe" aria-hidden="true">
+        <span class="wf-corner wf-tl"></span>
+        <span class="wf-corner wf-tr"></span>
+        <span class="wf-corner wf-bl"></span>
+        <span class="wf-corner wf-br"></span>
       </div>
+
+      <!-- Portrait -->
+      <div class="cinema-portrait-wrap animate-fade-up" id="heroPhotoFrame">
+        <div class="cinema-rim-glow" aria-hidden="true"></div>
+        <img src="assets/images/photo5.png" alt="Jasir - E-Commerce Executive & Flutter Developer"
+          class="cinema-portrait-img" />
+        <div class="cinema-portrait-vignette" aria-hidden="true"></div>
+      </div>
+
+      <!-- Overlapping Display Typography -->
+      <div class="cinema-typo animate-fade-up delay-1">
+        <h1 class="cinema-name">
+          <span>MUHAMMED</span>
+          <span>JASIR<em class="cinema-name-dot">.</em></span>
+        </h1>
+        <p class="cinema-role">
+          E-COMMERCE EXECUTIVE<br />
+          FLUTTER DEVELOPER &amp; SHOPIFY
+        </p>
+      </div>
+
+      <!-- Bottom-left CTA -->
+      <a href="#projects" class="cinema-cta animate-fade-up delay-2">
+        <span>VIEW PORTFOLIO</span>
+        <span class="cinema-cta-line" aria-hidden="true"></span>
+      </a>
+
+      <!-- Bottom-right Editorial Index -->
+      <div class="cinema-index animate-fade-up delay-2" aria-hidden="true">01</div>
+    </div>
+
+    <!-- Bottom-left minimal socials -->
+    <div class="cinema-socials">
+      <a href="mailto:muhammedjasire@gmail.com" aria-label="Email" title="Email">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="2" y="4" width="20" height="16" rx="2" />
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+        </svg>
+      </a>
+      <a href="https://www.linkedin.com/in/jasire" target="_blank" rel="noopener" aria-label="LinkedIn"
+        title="LinkedIn">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" />
+          <circle cx="4" cy="4" r="2" />
+        </svg>
+      </a>
+      <a href="tel:+917034415936" aria-label="Phone" title="Phone">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path
+            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.29h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.09a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16a2 2 0 0 1 .27.92z" />
+        </svg>
+      </a>
     </div>
   </section>
 
@@ -110,91 +159,81 @@
         <h2 class="section-title">Who am I?</h2>
         <div class="section-line"></div>
       </div>
-      <div class="about-grid">
-        <div class="about-photo-col">
-          <div class="about-code-window">
-            <div class="window-header">
-              <div class="window-buttons">
-                <span class="window-dot red"></span>
-                <span class="window-dot yellow"></span>
-                <span class="window-dot green"></span>
-              </div>
-              <div class="window-title">jasir_profile.dart</div>
+
+      <div class="about-editorial">
+        <!-- Left: Structured Executive Snapshot -->
+        <aside class="about-profile-card about-photo-col">
+          <div class="profile-card-head">
+            <div>
+              <span class="profile-kicker">Profile Snapshot</span>
+              <h3>Jasir</h3>
+              <p>E-Commerce Executive · Flutter Developer</p>
             </div>
-            <div class="window-body">
-              <pre><code><span class="code-keyword">class</span> <span class="code-class">Jasir</span> <span class="code-keyword">extends</span> <span class="code-class">Developer</span> {
-  <span class="code-keyword">final</span> String role = <span class="code-string">'Flutter Dev'</span>;
-  <span class="code-keyword">final</span> String location = <span class="code-string">'Pulikkal'</span>;
-  <span class="code-keyword">final</span> List&lt;String&gt; stack = [
-    <span class="code-string">'Flutter'</span>, <span class="code-string">'Dart'</span>,
-    <span class="code-string">'GetX'</span>, <span class="code-string">'REST APIs'</span>
-  ];
-  <span class="code-keyword">final</span> bool available = <span class="code-keyword">true</span>;
-}</code></pre>
-            </div>
-            <div class="about-exp-badge">
-              <span class="badge-num">1<span style="font-size:0.5em">yr</span></span>
-              <span class="badge-label">Experience</span>
-            </div>
+            <span class="profile-exp-pill">1 Yr Exp</span>
           </div>
-        </div>
+
+          <ul class="profile-meta-list">
+            <li>
+              <span class="meta-label">Location</span>
+              <span class="meta-val">Pulikkal, Kerala, India</span>
+            </li>
+            <li>
+              <span class="meta-label">Experience</span>
+              <span class="meta-val">Sysbreeze Technologies</span>
+            </li>
+            <li>
+              <span class="meta-label">Education</span>
+              <span class="meta-val">Higher Secondary (+2) · Humanities</span>
+            </li>
+            <li>
+              <span class="meta-label">Languages</span>
+              <span class="meta-val">Malayalam · English</span>
+            </li>
+            <li>
+              <span class="meta-label">Live Platforms</span>
+              <span class="meta-val">Google Play · Shopify (nexons.online)</span>
+            </li>
+          </ul>
+
+          <div class="profile-card-foot">
+            <span class="profile-status-dot"></span>
+            <span>Open to E-Commerce &amp; Flutter Roles</span>
+          </div>
+        </aside>
+
+        <!-- Right: Editorial Summary + 4 Focus Pillars -->
         <div class="about-text-col">
           <p class="about-lead">
-            I'm a <strong class="text-accent">Flutter developer</strong> with 1 year of hands-on experience in mobile app development, passionate about delivering polished, production-ready applications.
+            I bridge <strong class="text-accent">e-commerce store operations</strong> with <strong
+              class="text-accent">production mobile app development</strong>—building storefronts that sell and apps
+            that scale.
           </p>
           <p class="about-body">
-            I've spent time learning Dart, building responsive UI components, and shipping real apps to the Play Store. I'm eager to join a team where I can grow, collaborate, and contribute to meaningful projects.
+            With hands-on experience in Shopify store setup, product listing, variations, SKU &amp; inventory control,
+            COD &amp; payment workflows, and Meta Ads, I also engineered and published CareMall apps on the Google Play
+            Store. Currently expanding into Amazon Seller Central, Flipkart, and Meesho.
           </p>
-          <div class="about-facts">
-            <div class="fact-item">
-              <div class="fact-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
-              </div>
-              <div>
-                <strong>3+ Apps</strong>
-                <span>Published on Play Store</span>
-              </div>
+
+          <div class="about-pillars">
+            <div class="pillar-card">
+              <span class="pillar-num">01</span>
+              <h4>Shopify Storefronts</h4>
+              <p>Store setup, product listings, variations, pricing, and SKU management.</p>
             </div>
-            <div class="fact-item">
-              <div class="fact-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
-              </div>
-              <div>
-                <strong>REST APIs</strong>
-                <span>Integrated & Consumed</span>
-              </div>
+            <div class="pillar-card">
+              <span class="pillar-num">02</span>
+              <h4>Play Store Apps</h4>
+              <p>Shipped CareMall, Earn+ &amp; Rider using Flutter, Dart &amp; REST APIs.</p>
             </div>
-            <div class="fact-item">
-              <div class="fact-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="8.5" r="4.5"/><path d="m10.6 10.6 7.4 7.4"/><path d="m14 14 3 3"/><path d="m18 18 3 3"/><path d="m4 4 3 3"/></svg>
-              </div>
-              <div>
-                <strong>KYC &amp; Auth</strong>
-                <span>Full Workflows Built</span>
-              </div>
+            <div class="pillar-card">
+              <span class="pillar-num">03</span>
+              <h4>Orders, COD &amp; Returns</h4>
+              <p>End-to-end order processing, payment setup, shipping &amp; refunds.</p>
             </div>
-            <div class="fact-item">
-              <div class="fact-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" x2="9" y1="3" y2="18"/><line x1="15" x2="15" y1="6" y2="21"/></svg>
-              </div>
-              <div>
-                <strong>Google Maps</strong>
-                <span>Navigation Integration</span>
-              </div>
-            </div>
-          </div>
-          <div class="about-info-row">
-            <div class="info-chip">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-              Pulikkal, Kerala
-            </div>
-            <div class="info-chip">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h5"/><path d="M17 12h5"/><path d="M7 12a5 5 0 0 1 5-5 5 5 0 0 1 5 5"/><path d="M7 12a5 5 0 0 0 5 5 5 5 0 0 0 5-5"/></svg>
-              Malayalam · English
-            </div>
-            <div class="info-chip">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-              Flutter Certified
+            <div class="pillar-card">
+              <span class="pillar-num">04</span>
+              <h4>Meta Ads &amp; Marketplaces</h4>
+              <p>Performance campaigns alongside Amazon, Flipkart &amp; Meesho growth.</p>
             </div>
           </div>
         </div>
@@ -210,120 +249,99 @@
         <h2 class="section-title">What I work with</h2>
         <div class="section-line"></div>
       </div>
-      <div class="skills-grid">
-        <div class="skill-card" data-delay="0">
-          <div class="skill-card-header">
-            <div class="skill-icon">
-              <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M57.5 12.5L20 50L38.75 68.75L95 12.5H57.5Z" fill="#54C5F8"/>
-                <path d="M57.5 50L38.75 68.75L57.5 87.5H95L57.5 50Z" fill="#01579B"/>
-                <path d="M38.75 68.75L57.5 50L76.25 68.75L57.5 87.5L38.75 68.75Z" fill="#29B6F6"/>
-              </svg>
-            </div>
-            <h3>Flutter & Dart</h3>
+
+      <div class="skills-matrix">
+        <!-- Track 1: E-Commerce & Store Operations -->
+        <div class="skill-track skill-card" data-delay="0">
+          <div class="track-header">
+            <span class="track-badge track-ecom">Track 01</span>
+            <h3>E-Commerce &amp; Store Operations</h3>
+            <p>Storefront management, marketplace listings, ad campaigns, and fulfillment.</p>
           </div>
-          <p class="skill-desc">Crafting beautiful, high-performance native Android & iOS applications using the Flutter framework and clean Dart code.</p>
-          <div class="skill-card-tags">
-            <span>Widgets</span><span>Material UI</span><span>Animations</span><span>OOP</span>
+          <div class="track-items">
+            <div class="track-item">
+              <div class="track-item-top">
+                <strong>Shopify Store Management</strong>
+                <span>Store Setup · SKUs</span>
+              </div>
+              <p>Product listing, descriptions, pricing, product variations, and inventory control.</p>
+            </div>
+            <div class="track-item">
+              <div class="track-item-top">
+                <strong>Marketplace Platforms</strong>
+                <span>Amazon · Flipkart · Meesho</span>
+              </div>
+              <p>Amazon Seller Central catalog workflows and multi-marketplace expansion.</p>
+            </div>
+            <div class="track-item">
+              <div class="track-item-top">
+                <strong>Orders, COD &amp; Fulfillment</strong>
+                <span>Payments · Returns</span>
+              </div>
+              <p>Order processing, COD &amp; payment configurations, shipping, and returns &amp; refunds.</p>
+            </div>
+            <div class="track-item">
+              <div class="track-item-top">
+                <strong>Meta Ads &amp; Reporting</strong>
+                <span>Excel · Google Sheets</span>
+              </div>
+              <p>Meta &amp; Facebook Advertising campaigns, SKU sheets, and sales tracking.</p>
+            </div>
           </div>
         </div>
 
-        <div class="skill-card" data-delay="100">
-          <div class="skill-card-header">
-            <div class="skill-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" xmlns="http://www.w3.org/2000/svg">
-                <path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z" stroke-linejoin="round"/>
-                <path d="M7 10v4M17 10v4M10 7h4M10 17h4" stroke-linecap="round"/>
-              </svg>
+        <!-- Track 2: Flutter & Mobile Engineering -->
+        <div class="skill-track skill-card" data-delay="120">
+          <div class="track-header">
+            <span class="track-badge track-dev">Track 02</span>
+            <h3>Flutter &amp; Mobile Engineering</h3>
+            <p>Cross-platform e-commerce apps shipped from Figma to Google Play Store.</p>
+          </div>
+          <div class="track-items">
+            <div class="track-item">
+              <div class="track-item-top">
+                <strong>Flutter &amp; Dart</strong>
+                <span>Android · iOS</span>
+              </div>
+              <p>Responsive UI components, clean state management with GetX &amp; Provider.</p>
             </div>
-            <h3>State Management</h3>
-          </div>
-          <p class="skill-desc">Structuring application business logic, reactive streams, state transitions, and context-based state trees cleanly.</p>
-          <div class="skill-card-tags">
-            <span>GetX</span><span>Provider</span><span>Reactivity</span><span>Controllers</span>
-          </div>
-        </div>
-
-        <div class="skill-card" data-delay="200">
-          <div class="skill-card-header">
-            <div class="skill-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" xmlns="http://www.w3.org/2000/svg">
-                <circle cx="12" cy="12" r="10"/>
-                <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" stroke-linecap="round"/>
-              </svg>
+            <div class="track-item">
+              <div class="track-item-top">
+                <strong>E-Commerce App Flows</strong>
+                <span>Cart · Checkout</span>
+              </div>
+              <p>Product catalogs, wishlist, multi-step checkout, payment integration &amp; order tracking.</p>
             </div>
-            <h3>REST API / HTTP</h3>
-          </div>
-          <p class="skill-desc">Integrating backend REST APIs, parsing structured JSON payloads, and executing secure async network communication.</p>
-          <div class="skill-card-tags">
-            <span>REST/JSON</span><span>HTTP Client</span><span>Dio</span><span>Async/Await</span>
-          </div>
-        </div>
-
-        <div class="skill-card" data-delay="300">
-          <div class="skill-card-header">
-            <div class="skill-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" xmlns="http://www.w3.org/2000/svg">
-                <ellipse cx="12" cy="5" rx="9" ry="3"/>
-                <path d="M3 5v14c0 1.657 4.03 3 9 3s9-1.343 9-3V5" stroke-linecap="round"/>
-                <path d="M3 12c0 1.657 4.03 3 9 3s9-1.343 9-3" stroke-linecap="round"/>
-              </svg>
+            <div class="track-item">
+              <div class="track-item-top">
+                <strong>REST APIs &amp; Deep Linking</strong>
+                <span>Auth · KYC</span>
+              </div>
+              <p>RESTful JSON integration, user authentication, KYC verification &amp; affiliate links.</p>
             </div>
-            <h3>Local Database</h3>
-          </div>
-          <p class="skill-desc">Persisting application preferences, secure user tokens, local database caching, and offline-first storage pipelines.</p>
-          <div class="skill-card-tags">
-            <span>Hive</span><span>Key-Value</span><span>Offline Sync</span><span>TypeAdapters</span>
-          </div>
-        </div>
-
-        <div class="skill-card" data-delay="400">
-          <div class="skill-card-header">
-            <div class="skill-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" xmlns="http://www.w3.org/2000/svg">
-                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" stroke-linecap="round" stroke-linejoin="round"/>
-                <circle cx="12" cy="10" r="3"/>
-              </svg>
+            <div class="track-item">
+              <div class="track-item-top">
+                <strong>Maps &amp; Local Persistence</strong>
+                <span>Google Maps · Hive</span>
+              </div>
+              <p>Delivery route navigation, live tracking, offline caching, and Play Console releases.</p>
             </div>
-            <h3>Google Maps</h3>
-          </div>
-          <p class="skill-desc">Integrating map views, location tracking, destination navigation, geofences, and custom map markers.</p>
-          <div class="skill-card-tags">
-            <span>Map Views</span><span>Markers</span><span>Polylines</span><span>Geolocator</span>
-          </div>
-        </div>
-
-        <div class="skill-card" data-delay="500">
-          <div class="skill-card-header">
-            <div class="skill-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" xmlns="http://www.w3.org/2000/svg">
-                <polyline points="16 18 22 12 16 6"/>
-                <polyline points="8 6 2 12 8 18"/>
-              </svg>
-            </div>
-            <h3>Tools & Workspace</h3>
-          </div>
-          <p class="skill-desc">Operating in advanced environments with integrated version control pipelines, debugging systems, and build servers.</p>
-          <div class="skill-card-tags">
-            <span>VS Code</span><span>Git & GitHub</span><span>Android Studio</span><span>Play Console</span>
           </div>
         </div>
       </div>
+
       <div class="tech-bubbles">
-        <span class="tech-bubble">Flutter</span>
-        <span class="tech-bubble">Dart</span>
+        <span class="tech-bubble">Shopify</span>
+        <span class="tech-bubble">Amazon Seller Central</span>
+        <span class="tech-bubble">Meta Ads</span>
+        <span class="tech-bubble">Product Listing &amp; SKUs</span>
+        <span class="tech-bubble">COD &amp; Payments</span>
+        <span class="tech-bubble">Shipping &amp; Returns</span>
+        <span class="tech-bubble">Flutter &amp; Dart</span>
         <span class="tech-bubble">GetX</span>
-        <span class="tech-bubble">Provider</span>
-        <span class="tech-bubble">Hive</span>
         <span class="tech-bubble">REST API</span>
-        <span class="tech-bubble">HTTP</span>
         <span class="tech-bubble">Google Maps</span>
-        <span class="tech-bubble">Deep Linking</span>
-        <span class="tech-bubble">KYC Flow</span>
-        <span class="tech-bubble">Play Store</span>
-        <span class="tech-bubble">Git</span>
-        <span class="tech-bubble">Android Studio</span>
-        <span class="tech-bubble">VS Code</span>
+        <span class="tech-bubble">Excel &amp; Google Sheets</span>
       </div>
     </div>
   </section>
@@ -343,17 +361,17 @@
             <div class="dot-core"></div>
           </div>
           <div class="timeline-card">
-            <div class="timeline-badge edu">Education</div>
-            <h3>Flutter Development Training</h3>
-            <h4>Haris &amp; Co.</h4>
-            <span class="timeline-period">6 Months · Intensive Bootcamp</span>
+            <div class="timeline-badge edu">Education &amp; Training</div>
+            <h3>Higher Secondary (+2) – Humanities</h3>
+            <h4>Academic Foundation &amp; E-Commerce Training</h4>
+            <span class="timeline-period">Higher Secondary · Self-Driven Shopify &amp; Flutter Practice</span>
             <ul class="timeline-list">
-              <li>Hands-on training in Dart programming and Flutter framework</li>
-              <li>State management, API integration, and deep linking</li>
-              <li>Built and published real-world apps on the Play Store</li>
+              <li>Completed Higher Secondary (+2) in Humanities</li>
+              <li>Built hands-on Shopify store workflows (nexons.online) with SKUs, variations, and COD setup</li>
+              <li>Trained in Dart, Flutter, REST APIs, and Play Store publishing</li>
             </ul>
             <div class="timeline-tags">
-              <span>Flutter</span><span>Dart</span><span>GetX</span><span>Hive</span>
+              <span>Humanities</span><span>Shopify</span><span>Flutter</span><span>Dart</span>
             </div>
           </div>
         </div>
@@ -362,17 +380,17 @@
             <div class="dot-core"></div>
           </div>
           <div class="timeline-card">
-            <div class="timeline-badge">Current</div>
+            <div class="timeline-badge">Work Experience</div>
             <h3>Flutter Developer</h3>
             <h4>Sysbreeze Technologies</h4>
-            <span class="timeline-period">1 Year · Mobile Development</span>
+            <span class="timeline-period">1 Year · E-Commerce &amp; Mobile Development</span>
             <ul class="timeline-list">
-              <li>Contributed to mobile application development using Flutter and Dart</li>
-              <li>Built responsive, reusable UI components following design guidelines</li>
-              <li>Collaborated with the team on feature development and bug fixes</li>
+              <li>Developed e-commerce features including product catalogs, cart, and checkout</li>
+              <li>Worked on payment integration and order management</li>
+              <li>Integrated APIs and delivery tracking features</li>
             </ul>
             <div class="timeline-tags">
-              <span>Flutter</span><span>Dart</span><span>UI/UX</span>
+              <span>Flutter</span><span>Dart</span><span>E-Commerce</span><span>REST API</span>
             </div>
           </div>
         </div>
@@ -390,88 +408,475 @@
       </div>
       <div class="projects-grid">
 
-        <!-- CareMall E-Commerce -->
-        <div class="project-card" data-delay="0">
-          <div class="project-header">
-            <div class="project-icon ecom">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <!-- CareMall E-Commerce (Flagship Showcase) -->
+        <article class="project-card project-showcase" data-delay="0" id="caremallShowcase">
+          <div class="showcase-info">
+            <div class="showcase-top-meta">
+              <span class="showcase-badge">Featured App</span>
+              <span class="project-status live">● Live on Play Store</span>
             </div>
-            <div class="project-links">
-              <a href="https://play.google.com/store/apps/caremall.care_mail" target="_blank" class="project-link" aria-label="Play Store">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-          </div>
-          <h3 class="project-name">CareMall</h3>
-          <p class="project-type">E-Commerce Application</p>
-          <p class="project-desc">Designed, developed, and published a Flutter-based e-commerce mobile app on the Google Play Store with product listing, category navigation, and smooth checkout flows.</p>
-          <div class="project-tags">
-            <span>Flutter</span><span>Dart</span><span>REST API</span><span>Play Store</span>
-          </div>
-          <div class="project-footer">
-            <span class="project-status live">● Live on Play Store</span>
-          </div>
-        </div>
 
-        <!-- CareMall Earn -->
-        <div class="project-card featured" data-delay="150">
-          <div class="project-glow"></div>
-          <div class="project-header">
-            <div class="project-icon earn">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            <div class="showcase-title-row">
+              <div class="project-icon ecom">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <circle cx="9" cy="21" r="1" />
+                  <circle cx="20" cy="21" r="1" />
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="project-name showcase-name">CareMall</h3>
+                <p class="project-type showcase-type">E-Commerce Mobile Application</p>
+              </div>
             </div>
-            <div class="project-links">
-              <a href="https://play.google.com/store/apps/details?id=com.caremall.affiliate" target="_blank" class="project-link" aria-label="Play Store">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-          </div>
-          <div class="featured-label">Featured</div>
-          <h3 class="project-name">CareMall Earns</h3>
-          <p class="project-type">Affiliate Platform</p>
-          <p class="project-desc">Affiliate e-commerce app with REST API integration, authentication, commission tracking, dashboard analytics, deep linking, link generation, KYC workflow, and withdrawal request management systems.</p>
-          <div class="project-tags">
-            <span>Flutter</span><span>REST API</span><span>Auth</span><span>KYC</span><span>Deep Link</span>
-          </div>
-          <div class="project-footer">
-            <span class="project-status live">● Live on Play Store</span>
-          </div>
-        </div>
 
-        <!-- CareMall Rider -->
-        <div class="project-card" data-delay="300">
+            <p class="project-desc showcase-desc">
+              Designed, developed, and published a full-featured Flutter e-commerce app on the Google Play
+              Store—featuring personalized discovery, brand &amp; category browsing, shoppable video reels, and a 3-step
+              cart checkout flow.
+            </p>
+
+            <!-- Interactive Screen Selector -->
+            <div class="screen-switcher" role="tablist" aria-label="CareMall app screens">
+              <button type="button" class="screen-tab active" role="tab" aria-selected="true"
+                data-index="0">Home</button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false"
+                data-index="1">Categories</button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false" data-index="2">Video
+                Reels</button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false" data-index="3">My Cart</button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false" data-index="4">Splash</button>
+            </div>
+
+            <div class="screen-detail-box" id="caremallScreenDetail">
+              <span class="screen-detail-code" id="caremallScreenCode">01 / 05</span>
+              <p class="screen-detail-text" id="caremallScreenText">Home discovery feed with live product search, Earn+
+                rewards shortcut, hero banners, brand strip, categories, and flash deal cards.</p>
+            </div>
+
+            <div class="project-tags">
+              <span>Flutter</span><span>Dart</span><span>REST API</span><span>GetX</span><span>Play Store</span>
+            </div>
+
+            <div class="showcase-actions">
+              <a href="https://play.google.com/store/apps/caremall.care_mail" target="_blank" rel="noopener"
+                class="btn-primary showcase-cta">
+                <span>View on Play Store</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+              </a>
+              <button type="button" class="btn-outline showcase-expand-btn" id="caremallExpandBtn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="15 3 21 3 21 9" />
+                  <polyline points="9 21 3 21 3 15" />
+                  <line x1="21" y1="3" x2="14" y2="10" />
+                  <line x1="3" y1="21" x2="10" y2="14" />
+                </svg>
+                <span>Fullscreen Preview</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="showcase-stage">
+            <div class="stage-backdrop-glow" aria-hidden="true"></div>
+
+            <div class="phone-stage-row">
+              <button type="button" class="stage-nav-btn" id="caremallPrevBtn" aria-label="Previous screenshot">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 18 9 12 15 6" />
+                </svg>
+              </button>
+
+              <div class="phone-mockup" id="caremallPhoneMockup" role="button" tabindex="0"
+                aria-label="Open CareMall screenshot in fullscreen">
+                <div class="phone-speaker" aria-hidden="true"></div>
+                <div class="phone-screen">
+                  <img src="assets/images/caremall/caremall-home.jpg" alt="CareMall Home Screen"
+                    id="caremallActiveImg" />
+                  <div class="phone-zoom-hint" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="11" cy="11" r="8" />
+                      <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                      <line x1="11" y1="8" x2="11" y2="14" />
+                      <line x1="8" y1="11" x2="14" y2="11" />
+                    </svg>
+                    <span>Click to zoom</span>
+                  </div>
+                </div>
+              </div>
+
+              <button type="button" class="stage-nav-btn" id="caremallNextBtn" aria-label="Next screenshot">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+              </button>
+            </div>
+
+            <!-- 5-Screen Thumbnail Strip -->
+            <div class="showcase-thumbs" aria-label="Screenshot thumbnails">
+              <button type="button" class="thumb-item active" data-index="0" aria-label="Home screen">
+                <img src="assets/images/caremall/caremall-home.jpg" alt="CareMall Home thumbnail" loading="lazy" />
+              </button>
+              <button type="button" class="thumb-item" data-index="1" aria-label="Categories screen">
+                <img src="assets/images/caremall/caremall-categories.jpg" alt="CareMall Categories thumbnail"
+                  loading="lazy" />
+              </button>
+              <button type="button" class="thumb-item" data-index="2" aria-label="Video Reels screen">
+                <img src="assets/images/caremall/caremall-video.jpg" alt="CareMall Video Reels thumbnail"
+                  loading="lazy" />
+              </button>
+              <button type="button" class="thumb-item" data-index="3" aria-label="My Cart screen">
+                <img src="assets/images/caremall/caremall-cart.jpg" alt="CareMall Cart thumbnail" loading="lazy" />
+              </button>
+              <button type="button" class="thumb-item" data-index="4" aria-label="Splash screen">
+                <img src="assets/images/caremall/caremall-splash.png" alt="CareMall Splash thumbnail" loading="lazy" />
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- CareMall Earn+ (Flagship Showcase) -->
+        <article class="project-card project-showcase project-showcase-earn" data-delay="100" id="caremallEarnShowcase">
+          <div class="showcase-info">
+            <div class="showcase-top-meta">
+              <span class="showcase-badge earn-badge">Affiliate Platform</span>
+              <span class="project-status live">● Live on Play Store</span>
+            </div>
+
+            <div class="showcase-title-row">
+              <div class="project-icon earn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <line x1="12" y1="1" x2="12" y2="23" />
+                  <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="project-name showcase-name">CareMall Earn+</h3>
+                <p class="project-type showcase-type">Affiliate Marketing &amp; Commission App</p>
+              </div>
+            </div>
+
+            <p class="project-desc showcase-desc">
+              Affiliate e-commerce app with REST API integration, authentication, commission tracking, performance
+              analytics charts, deep linking, instant product link generation, KYC verification, and payout management.
+            </p>
+
+            <!-- Ordered 8-Screen Flow Selector -->
+            <div class="screen-switcher" role="tablist" aria-label="CareMall Earn+ app screens">
+              <button type="button" class="screen-tab active" role="tab" aria-selected="true" data-index="0">01
+                Splash</button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false" data-index="1">02
+                Dashboard</button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false" data-index="2">03
+                Analytics</button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false" data-index="3">04
+                Orders</button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false" data-index="4">05 Generate
+                Link</button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false" data-index="5">06 Link
+                Modal</button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false" data-index="6">07
+                Navigation</button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false" data-index="7">08 KYC</button>
+            </div>
+
+            <div class="screen-detail-box" id="earnScreenDetail">
+              <span class="screen-detail-code" id="earnScreenCode">01 / 08</span>
+              <p class="screen-detail-text" id="earnScreenText">Branded launch screen introducing Earn+ by CareMall with
+                a crisp, fast-loading white canvas.</p>
+            </div>
+
+            <div class="project-tags">
+              <span>Flutter</span><span>REST API</span><span>Auth</span><span>KYC</span><span>Deep
+                Link</span><span>Analytics</span>
+            </div>
+
+            <div class="showcase-actions">
+              <a href="https://play.google.com/store/apps/details?id=com.caremall.affiliate" target="_blank"
+                rel="noopener" class="btn-primary showcase-cta">
+                <span>View on Play Store</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+              </a>
+              <button type="button" class="btn-outline showcase-expand-btn" id="earnExpandBtn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="15 3 21 3 21 9" />
+                  <polyline points="9 21 3 21 3 15" />
+                  <line x1="21" y1="3" x2="14" y2="10" />
+                  <line x1="3" y1="21" x2="10" y2="14" />
+                </svg>
+                <span>Fullscreen Preview</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="showcase-stage">
+            <div class="stage-backdrop-glow earn-glow" aria-hidden="true"></div>
+
+            <div class="phone-stage-row">
+              <button type="button" class="stage-nav-btn" id="earnPrevBtn" aria-label="Previous Earn+ screenshot">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 18 9 12 15 6" />
+                </svg>
+              </button>
+
+              <div class="phone-mockup phone-mockup-cropped" id="earnPhoneMockup" role="button" tabindex="0"
+                aria-label="Open CareMall Earn+ screenshot in fullscreen">
+                <div class="phone-speaker" aria-hidden="true"></div>
+                <div class="phone-screen">
+                  <img src="assets/images/caremall-earn/earn-01-splash.png" alt="CareMall Earn+ Splash Screen"
+                    id="earnActiveImg" />
+                  <div class="phone-zoom-hint" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="11" cy="11" r="8" />
+                      <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                      <line x1="11" y1="8" x2="11" y2="14" />
+                      <line x1="8" y1="11" x2="14" y2="11" />
+                    </svg>
+                    <span>Click to zoom</span>
+                  </div>
+                </div>
+              </div>
+
+              <button type="button" class="stage-nav-btn" id="earnNextBtn" aria-label="Next Earn+ screenshot">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+              </button>
+            </div>
+
+            <!-- Ordered 8-Screen Thumbnail Strip -->
+            <div class="showcase-thumbs showcase-thumbs-cropped" aria-label="CareMall Earn+ screenshot thumbnails">
+              <button type="button" class="thumb-item active" data-index="0" aria-label="01 Splash screen">
+                <img src="assets/images/caremall-earn/earn-01-splash.png" alt="Earn+ Splash thumbnail" loading="lazy" />
+              </button>
+              <button type="button" class="thumb-item" data-index="1" aria-label="02 Dashboard screen">
+                <img src="assets/images/caremall-earn/earn-02-dashboard.jpg" alt="Earn+ Dashboard thumbnail"
+                  loading="lazy" />
+              </button>
+              <button type="button" class="thumb-item" data-index="2" aria-label="03 Analytics screen">
+                <img src="assets/images/caremall-earn/earn-03-analytics.jpg" alt="Earn+ Analytics thumbnail"
+                  loading="lazy" />
+              </button>
+              <button type="button" class="thumb-item" data-index="3" aria-label="04 Orders screen">
+                <img src="assets/images/caremall-earn/earn-04-orders.jpg" alt="Earn+ Orders thumbnail" loading="lazy" />
+              </button>
+              <button type="button" class="thumb-item" data-index="4" aria-label="05 Generate Link screen">
+                <img src="assets/images/caremall-earn/earn-05-generate-link.jpg" alt="Earn+ Generate Link thumbnail"
+                  loading="lazy" />
+              </button>
+              <button type="button" class="thumb-item" data-index="5" aria-label="06 Link Modal screen">
+                <img src="assets/images/caremall-earn/earn-06-link-modal.jpg" alt="Earn+ Link Modal thumbnail"
+                  loading="lazy" />
+              </button>
+              <button type="button" class="thumb-item" data-index="6" aria-label="07 Navigation drawer">
+                <img src="assets/images/caremall-earn/earn-07-drawer.jpg" alt="Earn+ Navigation drawer thumbnail"
+                  loading="lazy" />
+              </button>
+              <button type="button" class="thumb-item" data-index="7" aria-label="08 KYC Verification screen">
+                <img src="assets/images/caremall-earn/earn-08-kyc.jpg" alt="Earn+ KYC thumbnail" loading="lazy" />
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- CareMall Rider (Flagship Showcase) -->
+        <article class="project-card project-showcase project-showcase-rider" data-delay="150"
+          id="caremallRiderShowcase">
+          <div class="showcase-info">
+            <div class="showcase-top-meta">
+              <span class="showcase-badge rider-badge">Delivery Partner App</span>
+              <span class="project-status live">● Live on Play Store</span>
+            </div>
+
+            <div class="showcase-title-row">
+              <div class="project-icon rider">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <circle cx="5.5" cy="17.5" r="3.5" />
+                  <circle cx="18.5" cy="17.5" r="3.5" />
+                  <path d="M15 6h-5l-3 6h12l-2-4h-2zM15 6l1-3h3" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="project-name showcase-name">CareMall Rider</h3>
+                <p class="project-type showcase-type">Last-Mile Delivery &amp; Logistics App</p>
+              </div>
+            </div>
+
+            <p class="project-desc showcase-desc">
+              Delivery partner application built with Flutter &amp; GetX—featuring real-time online/offline duty toggle,
+              order dispatch &amp; COD tracking, multi-stop route planning, rider wallet &amp; withdrawals, and verified
+              KYC onboarding.
+            </p>
+
+            <!-- Ordered Screen Flow Selector -->
+            <div class="screen-switcher" role="tablist" aria-label="CareMall Rider app screens">
+              <button type="button" class="screen-tab active" role="tab" aria-selected="true" data-index="0">01
+                Splash</button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false" data-index="1">02
+                Orders</button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false" data-index="2">03 Route</button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false" data-index="3">04
+                Wallet</button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false" data-index="4">05
+                Profile</button>
+            </div>
+
+            <div class="screen-detail-box" id="riderScreenDetail">
+              <span class="screen-detail-code" id="riderScreenCode">01 / 05</span>
+              <p class="screen-detail-text" id="riderScreenText">Branded launch screen introducing Rider by CareMall
+                with a clean, instant-load presentation.</p>
+            </div>
+
+            <div class="project-tags">
+              <span>Flutter</span><span>Maps</span><span>GetX</span><span>COD &amp; Wallet</span><span>KYC</span>
+            </div>
+
+            <div class="showcase-actions">
+              <a href="https://play.google.com/store/apps/details?id=com.caremall.rider" target="_blank" rel="noopener"
+                class="btn-primary showcase-cta">
+                <span>View on Play Store</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+              </a>
+              <button type="button" class="btn-outline showcase-expand-btn" id="riderExpandBtn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="15 3 21 3 21 9" />
+                  <polyline points="9 21 3 21 3 15" />
+                  <line x1="21" y1="3" x2="14" y2="10" />
+                  <line x1="3" y1="21" x2="10" y2="14" />
+                </svg>
+                <span>Fullscreen Preview</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="showcase-stage">
+            <div class="stage-backdrop-glow rider-glow" aria-hidden="true"></div>
+
+            <div class="phone-stage-row">
+              <button type="button" class="stage-nav-btn" id="riderPrevBtn" aria-label="Previous Rider screenshot">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 18 9 12 15 6" />
+                </svg>
+              </button>
+
+              <div class="phone-mockup phone-mockup-cropped" id="riderPhoneMockup" role="button" tabindex="0"
+                aria-label="Open CareMall Rider screenshot in fullscreen">
+                <div class="phone-speaker" aria-hidden="true"></div>
+                <div class="phone-screen">
+                  <img src="assets/images/caremall-rider/rider-01-splash.png" alt="CareMall Rider Splash Screen"
+                    id="riderActiveImg" />
+                  <div class="phone-zoom-hint" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="11" cy="11" r="8" />
+                      <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                      <line x1="11" y1="8" x2="11" y2="14" />
+                      <line x1="8" y1="11" x2="14" y2="11" />
+                    </svg>
+                    <span>Click to zoom</span>
+                  </div>
+                </div>
+              </div>
+
+              <button type="button" class="stage-nav-btn" id="riderNextBtn" aria-label="Next Rider screenshot">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+              </button>
+            </div>
+
+            <!-- Ordered 5-Screen Thumbnail Strip -->
+            <div class="showcase-thumbs showcase-thumbs-cropped" aria-label="CareMall Rider screenshot thumbnails">
+              <button type="button" class="thumb-item active" data-index="0" aria-label="01 Splash screen">
+                <img src="assets/images/caremall-rider/rider-01-splash.png" alt="Rider Splash thumbnail"
+                  loading="lazy" />
+              </button>
+              <button type="button" class="thumb-item" data-index="1" aria-label="02 Orders screen">
+                <img src="assets/images/caremall-rider/rider-02-orders.jpg" alt="Rider Orders thumbnail"
+                  loading="lazy" />
+              </button>
+              <button type="button" class="thumb-item" data-index="2" aria-label="03 Route screen">
+                <img src="assets/images/caremall-rider/rider-03-route.jpg" alt="Rider Route thumbnail" loading="lazy" />
+              </button>
+              <button type="button" class="thumb-item" data-index="3" aria-label="04 Wallet screen">
+                <img src="assets/images/caremall-rider/rider-04-wallet.jpg" alt="Rider Wallet thumbnail"
+                  loading="lazy" />
+              </button>
+              <button type="button" class="thumb-item" data-index="4" aria-label="05 Profile screen">
+                <img src="assets/images/caremall-rider/rider-05-profile.jpg" alt="Rider Profile thumbnail"
+                  loading="lazy" />
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Nexon — Shopify Store -->
+        <div class="project-card" data-delay="200">
           <div class="project-header">
-            <div class="project-icon rider">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M15 6h-5l-3 6h12l-2-4h-2zM15 6l1-3h3"/></svg>
+            <div class="project-icon shopify">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+                <path d="M3 6h18" />
+                <path d="M16 10a4 4 0 0 1-8 0" />
+              </svg>
             </div>
             <div class="project-links">
-              <a href="https://play.google.com/store/apps/details?id=com.caremall.rider" target="_blank" class="project-link" aria-label="Play Store">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              <a href="https://nexons.online" target="_blank" rel="noopener" class="project-link"
+                aria-label="Visit Nexon Shopify Store">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
               </a>
             </div>
           </div>
-          <h3 class="project-name">CareMall Rider</h3>
-          <p class="project-type">Delivery Partner App</p>
-          <p class="project-desc">Delivery management app with Google Maps navigation, order tracking, COD collection, wallet management, earnings monitoring, and KYC verification workflows.</p>
+          <h3 class="project-name">Nexon — Shopify Store</h3>
+          <p class="project-type">E-Commerce Storefront</p>
+          <p class="project-desc">Built and configured a Shopify e-commerce store. Managed product listings,
+            descriptions, pricing, product variations, and SKU management, along with store settings, COD, and payment
+            options.</p>
           <div class="project-tags">
-            <span>Flutter</span><span>Maps</span><span>GetX</span><span>Wallet</span><span>KYC</span>
+            <span>Shopify</span><span>SKU Mgmt</span><span>Variations</span><span>COD &amp; Payments</span>
           </div>
           <div class="project-footer">
-            <span class="project-status live">● Live on Play Store</span>
+            <a href="https://nexons.online" target="_blank" rel="noopener" class="project-status live"
+              style="text-decoration:none;">● Live at nexons.online ↗</a>
           </div>
         </div>
 
         <!-- Training Projects -->
-        <div class="project-card" data-delay="450">
+        <div class="project-card" data-delay="300">
           <div class="project-header">
             <div class="project-icon train">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
             </div>
             <div class="project-links"></div>
           </div>
           <h3 class="project-name">Training Projects</h3>
           <p class="project-type">Practice Apps Collection</p>
-          <p class="project-desc">Developed Blogger App, To-Do List, Tea Shop, Weather App, and Notes App using Hive for local storage. Showcases API integration, state management, and UI skills.</p>
+          <p class="project-desc">Developed Blogger App, To-Do List, Tea Shop, Weather App, and Notes App using Hive for
+            local storage. Showcases API integration, state management, and UI skills.</p>
           <div class="project-tags">
             <span>Flutter</span><span>Hive</span><span>API</span><span>UI Design</span>
           </div>
@@ -496,22 +901,34 @@
       <div class="contact-grid">
         <div class="contact-info">
           <div class="contact-card">
-            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div>
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg></div>
             <h3>Email</h3>
             <a href="mailto:muhammedjasire@gmail.com">muhammedjasire@gmail.com</a>
           </div>
           <div class="contact-card">
-            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></div>
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" />
+                <circle cx="4" cy="4" r="2" />
+              </svg></div>
             <h3>LinkedIn</h3>
             <a href="https://www.linkedin.com/in/jasire" target="_blank">jasire</a>
           </div>
           <div class="contact-card">
-            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.29h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.09a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.29h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.09a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg></div>
             <h3>Phone</h3>
             <a href="tel:+917034415936">+91 70344 15936</a>
           </div>
           <div class="contact-card">
-            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg></div>
             <h3>Location</h3>
             <span>Pulikkal, Kerala, India</span>
           </div>
@@ -531,11 +948,15 @@
           </div>
           <div class="form-group">
             <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."
+              required></textarea>
           </div>
           <button type="submit" class="btn-primary btn-full" id="submitBtn">
             <span class="btn-text">Send Message</span>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
           </button>
           <div class="form-success" id="formSuccess">
             <span>✅ Message sent! I'll get back to you soon.</span>
@@ -550,7 +971,7 @@
     <!-- Wave Top Divider -->
     <div class="footer-wave">
       <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="#fafafa"/>
+        <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="#141518"/>
       </svg>
     </div>
 
@@ -565,21 +986,36 @@
             <span class="logo-bracket">/&gt;</span>
           </div>
           <p class="footer-tagline">
-            Flutter Developer crafting beautiful, high-performance cross-platform apps. From idea to Play Store — I ship it.
+            E-commerce Executive &amp; Flutter Developer building Shopify stores, managing catalogs &amp; Meta Ads, and
+            shipping Play Store mobile apps.
           </p>
           <div class="footer-socials">
             <a href="mailto:muhammedjasire@gmail.com" class="fsocial-btn" aria-label="Email" title="Email">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
             </a>
-            <a href="https://www.linkedin.com/in/jasire" target="_blank" rel="noopener" class="fsocial-btn" aria-label="LinkedIn" title="LinkedIn">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            <a href="https://www.linkedin.com/in/jasire" target="_blank" rel="noopener" class="fsocial-btn"
+              aria-label="LinkedIn" title="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
             </a>
             <a href="tel:+917034415936" class="fsocial-btn" aria-label="Phone" title="Phone">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.29h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.09a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.29h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.09a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16z" />
+              </svg>
             </a>
           </div>
           <div class="footer-status">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+              <polyline points="22 4 12 14.01 9 11.01" />
+            </svg>
             <span>Open to work</span>
           </div>
         </div>
@@ -589,29 +1025,41 @@
           <h4 class="footer-col-title">Navigation</h4>
           <ul class="footer-nav">
             <li><a href="#home">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-              Home
-            </a></li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+                Home
+              </a></li>
             <li><a href="#about">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-              About
-            </a></li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+                About
+              </a></li>
             <li><a href="#skills">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-              Skills
-            </a></li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+                Skills
+              </a></li>
             <li><a href="#experience">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-              Experience
-            </a></li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+                Experience
+              </a></li>
             <li><a href="#projects">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-              Projects
-            </a></li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+                Projects
+              </a></li>
             <li><a href="#contact">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-              Contact
-            </a></li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+                Contact
+              </a></li>
           </ul>
         </div>
 
@@ -620,29 +1068,41 @@
           <h4 class="footer-col-title">Expertise</h4>
           <ul class="footer-nav">
             <li><span class="footer-skill-item">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-              Flutter Development
-            </span></li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+                Shopify Store Management
+              </span></li>
             <li><span class="footer-skill-item">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-              REST API Integration
-            </span></li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+                Amazon Seller Central
+              </span></li>
             <li><span class="footer-skill-item">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-              State Management
-            </span></li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+                Meta Ads &amp; Campaigns
+              </span></li>
             <li><span class="footer-skill-item">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-              Google Maps Integration
-            </span></li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+                Orders, COD &amp; Fulfillment
+              </span></li>
             <li><span class="footer-skill-item">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-              KYC &amp; Auth Workflows
-            </span></li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+                Flutter Development
+              </span></li>
             <li><span class="footer-skill-item">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-              Play Store Publishing
-            </span></li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+                Play Store Publishing
+              </span></li>
           </ul>
         </div>
 
@@ -652,7 +1112,11 @@
           <ul class="footer-contact-list">
             <li>
               <div class="fcontact-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
               </div>
               <div>
                 <span class="fcontact-label">Email</span>
@@ -661,7 +1125,11 @@
             </li>
             <li>
               <div class="fcontact-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="14" height="20" x="5" y="2" rx="2" ry="2" />
+                  <path d="M12 18h.01" />
+                </svg>
               </div>
               <div>
                 <span class="fcontact-label">Phone</span>
@@ -670,7 +1138,11 @@
             </li>
             <li>
               <div class="fcontact-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
               </div>
               <div>
                 <span class="fcontact-label">Location</span>
@@ -699,7 +1171,46 @@
     </div><!-- /footer-body -->
   </footer>
 
+  <!-- ─── SCREENSHOT LIGHTBOX MODAL ─── -->
+  <div class="lightbox-modal" id="screenshotLightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle"
+    hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <div class="lightbox-meta">
+          <span class="lightbox-counter" id="lightboxCounter">01 / 05</span>
+          <h3 class="lightbox-title" id="lightboxTitle">CareMall — Home Screen</h3>
+        </div>
+        <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox-body">
+        <button type="button" class="lightbox-arrow prev" id="lightboxPrev" aria-label="Previous screenshot">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+        <div class="lightbox-image-wrap">
+          <img src="" alt="" id="lightboxImg" />
+        </div>
+        <button type="button" class="lightbox-arrow next" id="lightboxNext" aria-label="Next screenshot">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6" />
+          </svg>
+        </button>
+      </div>
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
   <script src="script.js"></script>
 </body>
-</html>
 
+</html>
